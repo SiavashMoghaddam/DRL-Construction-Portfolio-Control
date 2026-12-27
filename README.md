@@ -1,4 +1,4 @@
-# Generalizable Multi-Project Resource Flow Control in Construction Under Uncertainty Using Simulation-Based Deep Reinforcement Learning
+# Generalizable Multi-Project Resource Flow Control in Construction Under Uncertainty Using Deep Reinforcement Learning
 This repository contains the source code, simulation environment, and trained models for the manuscript under review.
 ## 📌 Overview
 <p align="justify">
