@@ -1,3 +1,4 @@
+# Generalizable Multi-Project Resource Flow Control in Construction Under Uncertainty Using Simulation-Based Deep Reinforcement Learning
 This repository contains the source code, simulation environment, and trained models for the manuscript under review.
 ## 📌 Overview
 <p align="justify">
@@ -10,7 +11,7 @@ To replicate the experiments and run the simulation–learning pipeline, ensure 
 - **Java Development Kit (JDK):** `17` (required for running exported AnyLogic simulation engines via Alpyne)
 - **AnyLogic:** `8.9.0` (required for inspecting or modifying the `.alp` source model)
 
-## Repository Structure
+## 📁 Repository Structure
 ```text
 ├── README.md                  # Project overview, installation, and replication guide
 ├── requirements.txt           # Python dependencies
